@@ -15,7 +15,7 @@ Team
 
 :heavy_check_mark: Ciro Valentin Martinez Gonzalez [[https://github.com/pilochincho]]
 
-[:heavy_check_mark: David Esteche] [(https://github.com/Davo-e)]
+[:heavy_check_mark: David Esteche] [[https://github.com/Davo-e]]
 
 [:heavy_check_mark: Johana Martínez] [[(https://github.com/JohanaMM)]]
 
