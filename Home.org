@@ -10,32 +10,18 @@ Esta wiki proporciona información detallada sobre el desarrollo de código.
 El repositorio abarca el Proyecto Integrador que trabaja interdisciplinariamente entre las asignaturas: PROGRAMACIÓN III, LABORATORIO III, METODOLOGÍA DE LA INVESTIGACIÓN, etc, para la Tecnicatura de Programación de la UTN Regional Mendoza.  
 El proyecto se trata de un programa para sacar turnos, que puede ser muy util de aplicar para cuando se requiere manejar o llevar control de turnos, utilizando registros de usuarios, alta y baja, etc.  Todo esto en el lenguaje de Python con una conexión a la base de datos MySql, la cuál es una base de datos relacional que permite crear, gestionar y consultar base de datos.
 
-## Lista de colaboradores
-
-- :heavy_check_mark: Ciro Valentin Martinez Gonzalez
-- :heavy_check_mark: David Esteche
-- :heavy_check_mark: Johana Martínez
-- :heavy_check_mark: Sofía Aguirre Zelay
-- :heavy_check_mark: Araceli Pintos
-- :heavy_check_mark: Augusto Casado
-- :heavy_check_mark: Gilda Carolina Mamani Condori
-- :heavy_check_mark: Margarita Luisa Campos
-- :heavy_check_mark: Marcelo Alejandro Boujón
-
-## Lista de colaboradores
-
-- :heavy_check_mark: Ciro Valentin Martinez Gonzalez
-- :heavy_check_mark: David Esteche
-- :heavy_check_mark: Johana Martínez
-- :heavy_check_mark: Sofía Aguirre Zelay
-- :heavy_check_mark: Araceli Pintos
-- :heavy_check_mark: Augusto Casado
-- :heavy_check_mark: Gilda Carolina Mamani Condori
-- :heavy_check_mark: Margarita Luisa Campos
-- :heavy_check_mark: Marcelo Alejandro Boujón
-
-
 Equipo:
+
+- :heavy_check_mark: Ciro Valentin Martinez Gonzalez (https://github.com/pilochincho)
+- :heavy_check_mark: David Esteche (https://github.com/Davo-e)
+- :heavy_check_mark: Johana Martínez
+- :heavy_check_mark: Sofía Aguirre Zelay
+- :heavy_check_mark: Araceli Pintos
+- :heavy_check_mark: Augusto Casado
+- :heavy_check_mark: Gilda Carolina Mamani Condori
+- :heavy_check_mark: Margarita Luisa Campos
+- :heavy_check_mark: Marcelo Alejandro Boujón
+
 
 - [Ciro Valentin Martinez Gonzalez] [https://github.com/pilochincho]
 - [David Esteche] (https://github.com/Davo-e)
