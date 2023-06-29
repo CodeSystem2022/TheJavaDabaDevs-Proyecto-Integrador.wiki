@@ -15,7 +15,6 @@ El proyecto se trata de un programa para sacar turnos, que puede ser muy util de
 - :heavy_check_mark: Ciro Valentin Martinez Gonzalez [[https://github.com/pilochincho]]
 - :heavy_check_mark: David Esteche [[https://github.com/Davo-e]]
 - :heavy_check_mark: Johana Martínez [[https://github.com/JohanaMM]]
-- :heavy_check_mark: Sofía Aguirre Zelay [[https://github.com/pilochincho]]
 - :heavy_check_mark: Araceli Pintos [[https://github.com/AraceliPintos]]
 - :heavy_check_mark: Augusto Casado [[https://github.com/Augustonc]]
 - :heavy_check_mark: Gilda Carolina Mamani Condori [[https://github.com/CMCNY]]
