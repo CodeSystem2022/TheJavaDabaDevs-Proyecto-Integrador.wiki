@@ -10,7 +10,7 @@ Esta wiki proporciona información detallada sobre el desarrollo de código.
 El repositorio abarca el Proyecto Integrador que trabaja interdisciplinariamente entre las asignaturas: PROGRAMACIÓN III, LABORATORIO III, METODOLOGÍA DE LA INVESTIGACIÓN, etc, para la Tecnicatura de Programación de la UTN Regional Mendoza.  
 El proyecto se trata de un programa para sacar turnos, que puede ser muy util de aplicar para cuando se requiere manejar o llevar control de turnos, utilizando registros de usuarios, alta y baja, etc.  Todo esto en el lenguaje de Python con una conexión a la base de datos MySql, la cuál es una base de datos relacional que permite crear, gestionar y consultar base de datos.
 
-** Team
+Team
 
 :heavy_check_mark: Ciro Valentin Martinez Gonzalez (https://github.com/pilochincho)
 
