@@ -62,48 +62,58 @@ Definición de la función mostrar_registros:
 
 Esta función se llama cuando se hace clic en el botón "Mostrar Registros". Se conecta a la base de datos MySQL y recupera todos los registros de la tabla "socios". Luego, crea una nueva ventana para mostrar los registros en un widget de texto. Si ocurre un error, muestra un mensaje de error.
 
+
 Creación de la ventana principal:
 
 La ventana principal se crea utilizando la clase Tk del módulo Tkinter. Se establece el título de la ventana y la geometría.
+
 
 Creación de etiquetas y campos de entrada para el registro de socios:
 
 Se crean etiquetas y campos de entrada para el nombre del socio, apellido, DNI, dirección, correo electrónico y número de teléfono.
 
+
 Creación del botón "Registrar Socio":
 
 Se crea un botón con el texto "Registrar Socio" y el comando se establece en la función registrar_socio.
+
 
 Creación de la etiqueta y el campo de entrada para buscar un socio:
 
 Se crea una etiqueta y un campo de entrada para buscar socios por nombre.
 
+
 Creación del botón "Buscar Socio":
 
 Se crea un botón con el texto "Buscar Socio" y el comando se establece en la función buscar_socio.
+
 
 Creación de la etiqueta y el campo de entrada para eliminar un socio:
 
 Se crea una etiqueta y un campo de entrada para eliminar socios por nombre.
 
+
 Creación del botón "Eliminar Socio":
 
 Se crea un botón con el texto "Eliminar Socio" y el comando se establece en la función eliminar_socio.
+
 
 Creación del botón "Mostrar Registros":
 
 Se crea un botón con el texto "Mostrar Registros" y el comando se establece en la función mostrar_registros.
 
+
 Ejecución del bucle de eventos principal:
 
 Se llama al método mainloop en la ventana principal para iniciar el bucle de eventos y mantener la aplicación GUI en funcionamiento.
 
-Se debe tener presente que para continuar con la ejecución de este código, se requiere tener instaladas las bibliotecas tkinter y mysql-connector-python.
+
+Se debe tener presente que, para continuar con la ejecución de este código, se requiere tener instaladas las bibliotecas tkinter y mysql-connector-python.
 Estas bibliotecas proporcionan las funcionalidades necesarias para crear la interfaz gráfica y realizar operaciones con la base de datos MySQL, respectivamente.  Este código muestra una interfaz gráfica básica donde se pueden registrar, buscar y eliminar socios en una base de datos MySQL.  Utiliza la biblioteca Tkinter para crear la GUI y la biblioteca mysql-connector-python para interactuar con la base de datos MySQL.
 
 Se debe tener en cuenta que este código debe incorporar una base de datos MySQL configurada y que se han establecido los parámetros correctos (como el host, usuario, contraseña y nombre de la base de datos) para conectarse a la base de datos en las secciones relevantes del código.  Hay que asegurarse de adaptar esos parámetros según la configuración de base de datos.
 
-También, este código solo proporciona una funcionalidad básica y puede requerir modificaciones y mejoras adicionales para adaptarse a tus necesidades específicas.
+Este código solo proporciona una funcionalidad básica y puede requerir modificaciones y mejoras adicionales para adaptarse a las necesidades específicas.
 
 
 
