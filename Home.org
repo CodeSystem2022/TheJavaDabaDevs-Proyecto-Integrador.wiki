@@ -7,9 +7,9 @@ Introducción
 
 Esta wiki proporciona información detallada sobre el desarrollo de código.
 
-El repositorio abarca el Proyecto Integrador que trabaja interdisciplinariamente en las asignaturas para la Tecnicatura de Programación de la UTN Regional Mendoza. El proyecto se trata de un programa para sacar turnos, que puede ser muy util de aplicar para cuando se requiere manejar o hacer turnos, utilizando registros de usuarios, alta y baja, etc. Todo esto en el lenguaje de Python con una conexión a la base de datos MySql, la cuál es una base de datos relacional que permite crear, gestionar y consultar base de datos relacionales.
+El repositorio abarca el Proyecto Integrador que trabaja interdisciplinariamente en las asignaturas para la Tecnicatura de Programación de la UTN Regional Mendoza.  El proyecto se trata de un programa para sacar turnos, que puede ser muy util de aplicar para cuando se requiere manejar o hacer turnos, utilizando registros de usuarios, alta y baja, etc.  Todo esto en el lenguaje de Python con una conexión a la base de datos MySql, la cuál es una base de datos relacional que permite crear, gestionar y consultar base de datos relacionales.
 
-Team
+** Team
 
 :heavy_check_mark: Ciro Valentin Martinez Gonzalez (https://github.com/pilochincho)
 
@@ -32,40 +32,29 @@ Team
 
 
 
-¿Qué funciones tiene el programa para registros de turnos?
-
-
-1.Registro de usuarios
-- Tiene una función que solicita al usuario un nombre, un email y un password.
-
-- Verifica si el usuario existe y almacena esta información en la base.
-
-- Si no existe sale el siguiente mensaje de error ('Ya existe un usuario con ese nombre o correo electrónico.').
-
-- Existe una tabla para almacenar los usuarios.
-
+*¿Qué funciones tiene el programa para registros de turnos?*
 
 
 * Definición de la función registrar_socio:
 
-Esta función se llama cuando se hace clic en el botón "Registrar Socio". Obtiene los datos ingresados por el usuario en los campos de entrada y se conecta a una base de datos MySQL. Luego, inserta los datos del socio en la tabla "socios". Si la operación tiene éxito, muestra un mensaje de éxito y borra los campos de entrada. Si ocurre un error, muestra un mensaje de error.
+Esta función se llama cuando se hace clic en el botón "Registrar Socio".  Obtiene los datos ingresados por el usuario en los campos de entrada y se conecta a una base de datos MySQL. Luego, inserta los datos del socio en la tabla "socios".  Si la operación tiene éxito, muestra un mensaje de éxito y borra los campos de entrada.  Si ocurre un error, muestra un mensaje de error.
 
 * Definición de la función buscar_socio:
 
-Esta función se llama cuando se hace clic en el botón "Buscar Socio". Obtiene el nombre ingresado por el usuario en el campo de búsqueda y se conecta a la base de datos MySQL. Busca socios con el nombre dado en la tabla "socios" y muestra los resultados en una ventana emergente. Si no se encuentran socios, muestra un mensaje que indica que no se encontraron socios. Si ocurre un error, muestra un mensaje de error.
+Esta función se llama cuando se hace clic en el botón "Buscar Socio".  Obtiene el nombre ingresado por el usuario en el campo de búsqueda y se conecta a la base de datos MySQL.  Busca socios con el nombre dado en la tabla "socios" y muestra los resultados en una ventana emergente.  Si no se encuentran socios, muestra un mensaje que indica que no se encontraron socios. Si ocurre un error, muestra un mensaje de error.
 
 * Definición de la función eliminar_socio:
 
-Esta función se llama cuando se hace clic en el botón "Eliminar Socio". Obtiene el nombre ingresado por el usuario en el campo de eliminación y se conecta a la base de datos MySQL. Elimina al socio con el nombre dado de la tabla "socios". Si la operación tiene éxito, muestra un mensaje de éxito y borra el campo de entrada. Si ocurre un error, muestra un mensaje de error.
+Esta función se llama cuando se hace clic en el botón "Eliminar Socio".  Obtiene el nombre ingresado por el usuario en el campo de eliminación y se conecta a la base de datos MySQL.  Elimina al socio con el nombre dado de la tabla "socios".  Si la operación tiene éxito, muestra un mensaje de éxito y borra el campo de entrada.  Si ocurre un error, muestra un mensaje de error.
 
 * Definición de la función mostrar_registros:
 
-Esta función se llama cuando se hace clic en el botón "Mostrar Registros". Se conecta a la base de datos MySQL y recupera todos los registros de la tabla "socios". Luego, crea una nueva ventana para mostrar los registros en un widget de texto. Si ocurre un error, muestra un mensaje de error.
+Esta función se llama cuando se hace clic en el botón "Mostrar Registros".  Se conecta a la base de datos MySQL y recupera todos los registros de la tabla "socios".  Luego, crea una nueva ventana para mostrar los registros en un widget de texto.  Si ocurre un error, muestra un mensaje de error.
 
 
 * Creación de la ventana principal:
 
-La ventana principal se crea utilizando la clase Tk del módulo Tkinter. Se establece el título de la ventana y la geometría.
+La ventana principal se crea utilizando la clase Tk del módulo Tkinter.  Se establece el título de la ventana y la geometría.
 
 
 
