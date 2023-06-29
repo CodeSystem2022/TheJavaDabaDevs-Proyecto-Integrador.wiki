@@ -3,12 +3,14 @@ Welcome to the TheJavaDabaDevs-Proyecto-Integrador wiki!
 
 Bienvenido a Wiki de The JavaDabaDev´s!
 
-Introduccion
+Introducción
+
 Esta wiki proporciona información detallada sobre el desarrollo de código.
 
-El repositorio abarca el proyecto integrador para la Tecnicatura de Programación de la UTN. El proyecto se trata de una app para sacar turnos, que puede ser muy util de aplicar para cuando se requiere manejar o hacer turnos, utilizando registros de usuarios, alta y baja, etc. Todo esto en el lenguaje de Python con una conexión a la base de datos MySql, la cuál es una base de datos relacional que permite crear, gestionar y consultar base de datos relacionales.
+El repositorio abarca el Proyecto Integrador que trabaja interdisciplinariamente en las asignaturas para la Tecnicatura de Programación de la UTN Regional Mendoza. El proyecto se trata de un programa para sacar turnos, que puede ser muy util de aplicar para cuando se requiere manejar o hacer turnos, utilizando registros de usuarios, alta y baja, etc. Todo esto en el lenguaje de Python con una conexión a la base de datos MySql, la cuál es una base de datos relacional que permite crear, gestionar y consultar base de datos relacionales.
 
 Team
+
 :heavy_check_mark: Ciro Valentin Martinez Gonzalez (https://github.com/pilochincho)
 
 :heavy_check_mark: David Esteche (https://github.com/Davo-e)
@@ -30,7 +32,9 @@ Team
 
 
 
-¿Qué tiene la app de turnos?
+¿Qué funciones tiene el programa para registros de turnos?
+
+
 1.Registro de usuarios
 - Tiene una función que solicita al usuario un nombre, un email y un password.
 
