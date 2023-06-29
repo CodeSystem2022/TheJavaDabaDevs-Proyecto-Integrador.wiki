@@ -14,14 +14,14 @@ El proyecto se trata de un programa para sacar turnos, que puede ser muy util de
 
 ## Lista de colaboradores
 
-- [Ciro Valentin Martinez Gonzalez](https://github.com/pilochincho)
-- [David Esteche](https://github.com/Davo-e)
-- [Johana Martínez](https://github.com/JohanaMM)
-- [Araceli Pintos](https://github.com/AraceliPintos)
-- [Augusto Casado](https://github.com/Augustonc)
-- [Gilda Carolina Mamani Condori](https://github.com/CMCNY)
-- [Margarita Luisa Campos](https://github.com/vrunito2021)
-- [Marcelo Alejandro Boujón](https://github.com/boujonmarcelo)
+- [Ciro Valentin Martinez Gonzalez] (https://github.com/pilochincho)
+- [David Esteche] (https://github.com/Davo-e)
+- [Johana Martínez] (https://github.com/JohanaMM)
+- [Araceli Pintos] (https://github.com/AraceliPintos)
+- [Augusto Casado] (https://github.com/Augustonc)
+- [Gilda Carolina Mamani Condori] (https://github.com/CMCNY)
+- [Margarita Luisa Campos] (https://github.com/vrunito2021)
+- [Marcelo Alejandro Boujón] (https://github.com/boujonmarcelo)
 
 
 *¿Qué funciones tiene el programa para registros de turnos?*
