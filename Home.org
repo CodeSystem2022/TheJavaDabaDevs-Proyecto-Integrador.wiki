@@ -12,7 +12,7 @@ El proyecto se trata de un programa para sacar turnos, que puede ser muy util de
 
 
 
-## Lista de colaboradores
+Equipo:
 
 - [Ciro Valentin Martinez Gonzalez] [https://github.com/pilochincho]
 - [David Esteche] (https://github.com/Davo-e)
