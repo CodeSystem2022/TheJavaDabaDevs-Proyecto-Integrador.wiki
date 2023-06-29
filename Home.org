@@ -14,7 +14,7 @@ El proyecto se trata de un programa para sacar turnos, que puede ser muy util de
 
 ## Lista de colaboradores
 
-- [Ciro Valentin Martinez Gonzalez] (https://github.com/pilochincho)
+- [Ciro Valentin Martinez Gonzalez] [https://github.com/pilochincho]
 - [David Esteche] (https://github.com/Davo-e)
 - [Johana Martínez] (https://github.com/JohanaMM)
 - [Araceli Pintos] (https://github.com/AraceliPintos)
